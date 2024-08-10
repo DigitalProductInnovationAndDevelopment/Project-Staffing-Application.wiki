@@ -1,6 +1,7 @@
 # 1. Introduction
 ## 1.1 Project Overview
 ## 1.2 Tech Stack
+
 ## 1.3 Getting Started
 
 # 2. Frontend
