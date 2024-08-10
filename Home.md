@@ -1,59 +1,77 @@
-# 1. Introduction
-## 1.1 Project Overview
-## 1.2 Tech Stack
-## 1.3 Getting Started
+# GREAT STAFF Wiki Outline
 
-# 2. Frontend
-## 2.1 Structure
-### 2.1.1 Available Pages
-### 2.1.2 State Management
-### 2.1.3 API Integration
-## 2.2 Using the Frontend
-### 2.2.1 User Authentication
-### 2.2.2 Project Management
-### 2.2.3 Edit Project & Profiles
-### 2.2.4 Assign Team
-### 2.2.4 Employee Management
-### 2.2.5 Edit Employee & Target Skills
-### 2.2.6 Global Skill Categories
-## 2.3 Extending the Frontend
-### 2.3.1 Adding New Components
-### 2.3.2 Implementing New Features
-### 2.3.3 Styling and UI/UX Improvements
+## [1. Introduction 📃](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/1.-Introduction-%F0%9F%93%83)
+- [1.1 Project Overview 📋](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/1.-Introduction-%F0%9F%93%83#11-project-overview-)
+- [1.2 Tech Stack 📦](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/1.-Introduction-%F0%9F%93%83#12-tech-stack-)
+- [1.3 Local Setup 🔧](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/1.-Introduction-%F0%9F%93%83#13-local-setup-)
 
-# 3. Backend
-## 3.1 Structure
-### 3.1.1 Routes
-### 3.1.2 Middleware
-### 3.1.3 Controller
-### 3.1.4 Services
-### 3.1.5 Models
-## 3.2 Using the Backend
-### 3.2.1 API Endpoints
-### 3.2.2 Authentication and Authorization
-### 3.2.3 Database Interactions
-## 3.3 Extending the Backend
-### 3.3.1 Adding New Models
-### 3.3.2 Implementing New API Endpoints
-### 3.3.3 Enhancing Existing Services
+## [2. Frontend 🖥️](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F)
+- [2.1 Structure 📂](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#21-structure-)
+  - [2.1.1 Available Pages](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#211-available-pages)
+  - [2.1.2 State Management](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#212-state-management)
+  - [2.1.3 API Integration](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#213-api-integration)
+- [2.2 Using the Frontend 💻](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#22-using-the-frontend-)
+  - [2.2.1 User Authentication](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#221-user-authentication)
+  - [2.2.2 Project Management](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#222-project-management)
+  - [2.2.3 Edit Project & Profiles](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#223-edit-project--profiles)
+  - [2.2.4 Assign Team](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#224-assign-team)
+  - [2.2.5 Employee Management](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#225-employee-management)
+  - [2.2.6 Edit Employee & Target Skills](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#226-edit-employee--target-skills)
+  - [2.2.7 Global Skill Categories](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#227-global-skill-categories)
+- [2.3 Extending the Frontend 🛠️](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#23-extending-the-frontend-%EF%B8%8F)
+  - [2.3.1 Adding New Components](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#231-adding-new-components)
+  - [2.3.2 Implementing New Features](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#232-implementing-new-features)
+  - [2.3.3 Styling and UI/UX Improvements](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/2.-Frontend-%F0%9F%96%A5%EF%B8%8F#233-styling-and-uiux-improvements)
 
-# 4. Mongo DB Database
-## 4.1 Schema Design
-## 4.2 Data Models
-## 4.3 Relationships
-## 4.4 Backup and Restore
+## [3. Backend 🔧](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7)
+- [3.1 Structure 📂](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#31-structure-)
+  - [3.1.1 Routes](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#311-routes)
+  - [3.1.2 Middleware](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#312-middleware)
+  - [3.1.3 Controller](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#313-controller)
+  - [3.1.4 Services](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#314-services)
+  - [3.1.5 Models](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#315-models)
+- [3.2 Using the Backend 🛠️](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#32-using-the-backend-%EF%B8%8F)
+  - [3.2.1 API Endpoints](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#321-api-endpoints)
+  - [3.2.2 Authentication and Authorization](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#322-authentication-and-authorization)
+  - [3.2.3 Database Interactions](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#323-database-interactions)
+- [3.3 Extending the Backend 🔍](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#33-extending-the-backend-)
+  - [3.3.1 Adding New Models](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#331-adding-new-models)
+  - [3.3.2 Implementing New API Endpoints](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#332-implementing-new-api-endpoints)
+  - [3.3.3 Enhancing Existing Services](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#333-enhancing-existing-services)
 
-# 5. Deployment, CI/CD & GitHub Actions
-## 5.1 Docker Configuration
-## 5.2 Branch Protection Rules
-## 5.2 CI/CD Pipeline & Runners
-## 5.3 CI/CD AWS Deployment Setup
+## [4. MongoDB Database 🗄️](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F)
+- [4.1 Schema Design ⚖️](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F#41-schema-design-%EF%B8%8F)
+- [4.2 Data Models+Structure 🔐](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F#42-data-modelsstructure-)
+- [4.3 Relationships 🔄](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F#43-relationships-)
+- [4.4 Backup, Restore, and Daily Reset](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F#44-backup-restore-and-daily-reset)
+- [MongoDB Configuration Secrets](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F#mongodb-configuration-secrets)
 
-# 6. Testing
-## 6.1 Backend Tests
-## 6.2 End-to-End Tests
+## [5. Deployment, CI/CD & GitHub Actions 🚀](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/5.-Deployment,-CI-CD-&-GitHub-Actions-%F0%9F%9A%80)
+- [5.1 Docker Configuration 🐳](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/5.-Deployment,-CI-CD-&-GitHub-Actions-%F0%9F%9A%80#51-docker-configuration-)
+- [5.2 Branch Protection Rules 🔒](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/5.-Deployment,-CI-CD-&-GitHub-Actions-%F0%9F%9A%80#52-branch-protection-rules-)
+- [5.3 CI/CD Pipeline & Runners 🏃](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/5.-Deployment,-CI-CD-&-GitHub-Actions-%F0%9F%9A%80#53-cicd-pipeline--runners-)
+- [5.4 CI/CD AWS Deployment Setup 💪](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/5.-Deployment,-CI-CD-&-GitHub-Actions-%F0%9F%9A%80#54-cicd-aws-deployment-setup-)
+- [Configuration Secrets 🔑](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/5.-Deployment,-CI-CD-&-GitHub-Actions-%F0%9F%9A%80#configuration-secrets-)
 
-# 7. Security
-## 7.1 Authentication
-## 7.2 Authorization
-## 7.3 Data Protection
+## [6. Testing 🧪](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/6.-Testing-%F0%9F%A7%AA)
+- [6.1 Backend Tests 🔙](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/6.-Testing-%F0%9F%A7%AA#61-backend-tests-)
+  - [Framework and Setup:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/6.-Testing-%F0%9F%A7%AA#framework-and-setup)
+  - [Key Test Files:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/6.-Testing-%F0%9F%A7%AA#key-test-files)
+  - [Running Backend Tests:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/6.-Testing-%F0%9F%A7%AA#running-backend-tests)
+  - [CI/CD Integration:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/6.-Testing-%F0%9F%A7%AA#cicd-integration)
+- [6.2 End-to-End Tests 🌐](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/6.-Testing-%F0%9F%A7%AA#62-end-to-end-tests-)
+  - [Framework and Setup:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/6.-Testing-%F0%9F%A7%AA#framework-and-setup-1)
+  - [Key Test Files:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/6.-Testing-%F0%9F%A7%AA#key-test-files-1)
+  - [Running E2E Tests:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/6.-Testing-%F0%9F%A7%AA#running-e2e-tests)
+  - [CI/CD Integration:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/6.-Testing-%F0%9F%A7%AA#cicd-integration-1)
+- [Example E2E Tests:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/6.-Testing-%F0%9F%A7%AA#example-e2e-test)
+
+## [7. Security 🔐](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90)
+- [7.1 Authentication 🔑](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#71-authentication-)
+  - [Authentication Flow:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#authentication-flow)
+  - [Implementation Details:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#implementation-details)
+  - [Mock Login Credentials:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#mock-login-credentials)
+- [7.2 Authorization 🛡️](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#72-authorization-%EF%B8%8F)
+  - [Authorization Process:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#authorization-process)
+  - [Role-Based Access Control:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#role-based-access-control)
+  - [Implementation:](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#implementation)
