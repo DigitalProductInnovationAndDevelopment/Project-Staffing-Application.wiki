@@ -1,0 +1,1 @@
+To access the **GREAT STAFF Live App** on the AWS Server klick here **[http://51.20.104.180](http://51.20.104.180/login)**
