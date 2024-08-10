@@ -1,4 +1,4 @@
-# GREAT STAFF Wiki Outline
+## GREAT STAFF Wiki Outline
 
 ### [1. Introduction 📃](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/1.-Introduction-%F0%9F%93%83)
 
