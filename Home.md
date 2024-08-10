@@ -30,7 +30,7 @@
   - [3.1.3 Controller](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#313-controller)
   - [3.1.4 Services](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#314-services)
   - [3.1.5 Models](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#315-models)
-- [3.2 Using the Backend 🛠️](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#32-using-the-backend-%EF%B8%8F)
+- [3.2 Using the Backend 🛠️](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#32-using-the-backend-)
   - [3.2.1 API Endpoints](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#321-api-endpoints)
   - [3.2.2 Authentication and Authorization](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#322-authentication-and-authorization)
   - [3.2.3 Database Interactions](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#323-database-interactions)
@@ -38,6 +38,7 @@
   - [3.3.1 Adding New Models](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#331-adding-new-models)
   - [3.3.2 Implementing New API Endpoints](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#332-implementing-new-api-endpoints)
   - [3.3.3 Enhancing Existing Services](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%F0%9F%94%A7#333-enhancing-existing-services)
+
 
 ## [4. MongoDB Database 🗄️](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F)
 - [4.1 Schema Design ⚖️](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F#41-schema-design-%EF%B8%8F)
