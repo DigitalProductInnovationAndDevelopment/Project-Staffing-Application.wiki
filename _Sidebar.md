@@ -8,6 +8,6 @@
 ### [6. Testing 🧪](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/6.-Testing-%F0%9F%A7%AA)
 ### [7. Security 🔐](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90)
 
-## Live App  🔗 **[http://51.20.104.180/](http://51.20.104.180/login)**
+### Live App  🔗 **[http://51.20.104.180/](http://51.20.104.180/login)**
 
 <img width="472" alt="great_staff_logo" src="https://github.com/user-attachments/assets/d9f873ff-6161-4227-bbdf-d6f13a74052c">
