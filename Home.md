@@ -44,7 +44,7 @@
 - [4.2 Data Models+Structure 🔐](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F#42-data-modelsstructure-)
 - [4.3 Relationships 🔄](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F#43-relationships-)
 - [4.4 Backup, Restore, and Daily Reset](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F#44-backup-restore-and-daily-reset)
-- [MongoDB Configuration Secrets](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F#mongodb-configuration-secrets)
+- [4.5 MongoDB Configuration Secrets](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F#45-mongodb-configuration-secrets)
 
 ## [5. Deployment, CI/CD & GitHub Actions 🚀](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/5.-Deployment,-CI-CD-&-GitHub-Actions-%F0%9F%9A%80)
 - [5.1 Docker Configuration 🐳](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/5.-Deployment,-CI-CD-&-GitHub-Actions-%F0%9F%9A%80#51-docker-configuration-)
