@@ -67,11 +67,5 @@
 - [Example E2E Tests](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/6.-Testing-%F0%9F%A7%AA#example-e2e-test)
 
 ## [7. Security 🔐](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90)
-- [7.1 Authentication 🔑](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#71-authentication-)
-  - [Authentication Flow](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#authentication-flow)
-  - [Implementation Details](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#implementation-details)
-  - [Mock Login Credentials](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#mock-login-credentials)
-- [7.2 Authorization 🛡️](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#72-authorization-%EF%B8%8F)
-  - [Authorization Process](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#authorization-process)
-  - [Role-Based Access Control](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#role-based-access-control)
-  - [Implementation](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#implementation)
+- [7.1 Authentication and Authentication 🔑](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#71-authentication-)
+- [7.2 Mock Login Credentials](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#72-authorization-%EF%B8%8F)
