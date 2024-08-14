@@ -38,6 +38,9 @@
   - [3.3.1 Adding New Models](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%E2%9A%99%EF%B8%8F#331-adding-new-models)
   - [3.3.2 Implementing New API Endpoints](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%E2%9A%99%EF%B8%8F#332-implementing-new-api-endpoints)
   - [3.3.3 Enhancing Existing Services](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%E2%9A%99%EF%B8%8F#333-enhancing-existing-services)
+  - [3.3.4 Adjusting the Matching Algorithm](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%E2%9A%99%EF%B8%8F#334-adjusting-the-matching-algorithm)
+  - [3.3.5 UML Diagram](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/3.-Backend-%E2%9A%99%EF%B8%8F#335-uml-diagram)
+
 
 ## [4. MongoDB Database 🗄️](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F)
 - [4.1 Schema Design ⚖️](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/4.-MongoDB-Database-%F0%9F%97%84%EF%B8%8F#41-schema-design-%EF%B8%8F)
