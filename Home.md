@@ -68,4 +68,4 @@
 
 ## [7. Security 🔐](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90)
 - [7.1 Authentication and Authentication 🔑](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#71-authentication-)
-- [7.2 Mock Login Credentials](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#72-authorization-%EF%B8%8F)
+- [7.2 Login Credentials](https://github.com/DigitalProductInnovationAndDevelopment/Project-Staffing-Application/wiki/7.-Security-%F0%9F%94%90#72-authorization-%EF%B8%8F)
